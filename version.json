@@ -1,18 +1,18 @@
 {
   "nitroxanalyser": {
-    "version": "4.76",
+    "version": "4.77",
     "build": null,
     "url": "https://raw.githubusercontent.com/c-chaskel/firmware-releases/main/nitroxanalyser.bin",
-    "sha256": "3149f6c325be7176fa4a4f79cb322f0c4edcbb815b0bae7d07cbcef13973d7d5",
-    "changelog": "Improves roll detection, printer feedback and reprints, and accepts additional roll codes from DiveStuff over Bluetooth.",
-    "signature": "MEUCIG_RT8oPoN3czzcEcacxfGd5Nu--ApqseOs7pvxXAkRcAiEA-hO8B7pnnlqNzZPpPCDyRQen9h1ZNbqpL8gNIr3vpSg"
+    "sha256": "eb231f5ab38e189942078cd41fe7f39e1fa3e0ca6cb11f473e567b490def75ce",
+    "changelog": "Fixes the Upload firmware file button in the device web interface. The download link now provides a signed Nitrox update file.",
+    "signature": "MEUCIQDykJ7LpFCO7P9RoR06gcUoHMQdfbsjxWFwaOy2CjoEBQIgSwqbaDRh6fAzC0JIRlpU1fuTv6plubYDkT7wDsepqnM"
   },
   "divesoftadapter": {
-    "version": "1.3.12",
+    "version": "1.3.13",
     "build": null,
     "url": "https://raw.githubusercontent.com/c-chaskel/firmware-releases/main/divesoftadapter.bin",
-    "sha256": "32ffd819eb0d291d73d0724a24fc1c7acff2ee3545f2cb3b528a664b391b48d3",
-    "changelog": "Adds a status LED off setting and persistent Bluetooth-only mode, keeps Wi-Fi off during a normal analyser feed, and makes the label date warning optional.",
-    "signature": "MEUCIQCCOjomVOBfyZM-gvNcHO-caiHxsiH4y0BsLEeYFdYwuwIgDfBWO5HYA4VUkp1Ao7FRG716EhNxNLq3cdtl9oICW_4"
+    "sha256": "c69b4e9f509e9b5518678926045818a85ca08c8598dc8e2c987fbd855ffea6ac",
+    "changelog": "Fixes the Upload firmware file button in the device web interface. The download link now provides a signed Trimix update file.",
+    "signature": "MEUCIQDLfKhc5VMjiFkOSXKxKeyIUL33dXqKrNXj8J-jWYaZ4gIgRxhp7rkjeChD3BlPuh6eIEDwcblfgd4TOxLAQPJt-Wk"
   }
 }
