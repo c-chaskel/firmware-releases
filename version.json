@@ -8,11 +8,11 @@
     "signature": "MEYCIQCJ0X966ysTXYvkwMD1tJo_fOiJFdix4q0qBlgjmgkrAwIhAI9ubTyq4enTKiaIC7IHBmAGcTrvvVouU5o2DKzWJmGv"
   },
   "divesoftadapter": {
-    "version": "1.3.14",
+    "version": "1.3.15",
     "build": null,
     "url": "https://raw.githubusercontent.com/c-chaskel/firmware-releases/main/divesoftadapter.bin",
-    "sha256": "9b3e06896205acafb2efd39bbb3ba93680cd31aafa1398487b904f8fde7da2e7",
-    "changelog": "Adds update reminders and clearer Wi-Fi setup. Labels use current O2. He 35.0* marks qualifying recent helium on a pause label. **.* means helium is unavailable. Reanalyse before use. Set the spread to 0.0–0.5 percentage points (default 0.2) in the Web UI or DiveStuff. See the DiveStuff guide.",
-    "signature": "MEQCIHqMNys31KjY0-9ik2kGqMMq9OyUVBSJgikmGchWXpCsAiB0QkrQJrxZ1sDucQPX_szn_qS31fT_JI_zAF--hG7X5Q"
+    "sha256": "abb8ecfec6a22524a7aa7c55bbe01f48b2e54611dba01020fbaf6291a090a794",
+    "changelog": "Restores live readings and printing for Divesoft analysers with extended gas records, percent signs and varied field spacing. Improves memory handling when starting an online update.",
+    "signature": "MEYCIQClPAoeeqadUvhbkV2S4G2M7vYkXcR1kYUvM7qt2bZITgIhANLM4a_F4M9Xrwwlf4hoUBm2rwcnPdyrDMIpEH78xkNc"
   }
 }
