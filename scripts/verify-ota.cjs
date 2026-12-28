@@ -15,7 +15,7 @@ const root = join(__dirname, "..");
 const manifest = JSON.parse(readFileSync(join(root, "version.json"), "utf8"));
 const releaseBase = "https://raw.githubusercontent.com/c-chaskel/firmware-releases/main/";
 
-for (const product of ["divesoftadapter", "nitroxanalyser"]) {
+for (const product of ["divesoftadapter", "trimix-xiao", "nitroxanalyser"]) {
   const release = manifest[product];
   assert(release?.version && release.signature, `Missing ${product} release metadata`);
   assert.equal(release.url, `${releaseBase}${product}.bin`);

@@ -8,11 +8,19 @@
     "signature": "MEYCIQCJ0X966ysTXYvkwMD1tJo_fOiJFdix4q0qBlgjmgkrAwIhAI9ubTyq4enTKiaIC7IHBmAGcTrvvVouU5o2DKzWJmGv"
   },
   "divesoftadapter": {
-    "version": "1.3.15",
+    "version": "1.3.16",
     "build": null,
     "url": "https://raw.githubusercontent.com/c-chaskel/firmware-releases/main/divesoftadapter.bin",
-    "sha256": "abb8ecfec6a22524a7aa7c55bbe01f48b2e54611dba01020fbaf6291a090a794",
-    "changelog": "Restores live readings and printing for Divesoft analysers with extended gas records, percent signs and varied field spacing. Improves memory handling when starting an online update.",
-    "signature": "MEYCIQClPAoeeqadUvhbkV2S4G2M7vYkXcR1kYUvM7qt2bZITgIhANLM4a_F4M9Xrwwlf4hoUBm2rwcnPdyrDMIpEH78xkNc"
+    "sha256": "95e68b50d89e67336adbf7e95e9c6a9d014bc66027f20940068e303de8f682a2",
+    "changelog": "ESP32-S3-Zero version. Shares the same analyser, Bluetooth, printing and update features as the new XIAO profile. Keep using the Zero download for Zero boards.",
+    "signature": "MEUCIQDjxa9eSx3tHF4SRnOgeuWcrvDZiNnuT66JOXg0KMo5YwIgWVS9EAwXHl_X8_8DTT9BetzGLvYb9QFcEQBdgF0BSRk"
+  },
+  "trimix-xiao": {
+    "version": "1.3.16",
+    "build": null,
+    "url": "https://raw.githubusercontent.com/c-chaskel/firmware-releases/main/trimix-xiao.bin",
+    "sha256": "fdba7af27bdce7e968b145626a6bae637599b98fd96a5cf010ae6f0684ba7607",
+    "changelog": "Seeed Studio XIAO ESP32S3 version with lower idle clock speed in Bluetooth-only mode, onboard orange status LED and dedicated update checks.",
+    "signature": "MEQCIF4hVhJQaaVSTN6ocUHirFDB2bVDLmozYuwvKerQwsXSAiAphSt1FYWqp10EbvFSlocDmstpmZSIAIL9fSKVmSjgIg"
   }
 }
